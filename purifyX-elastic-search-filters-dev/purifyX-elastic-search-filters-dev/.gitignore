@@ -1,0 +1,57 @@
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# pytest cache
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Coverage reports
+.coverage
+.coverage.*
+*.coveragerc
+
+# Pylint
+pylint-report.txt
+pylint-global-report.txt
+
+# Sphinx documentation
+docs/_build/
+
+# Flask/Django logs
+*.log
+*.log.*
+
+# Environment variables
+.env
+
+
